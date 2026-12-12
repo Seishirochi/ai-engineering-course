@@ -1,0 +1,15 @@
+{
+  "created": true,
+  "ticket_id": "TK-0002",
+  "equipment": "КМ-101",
+  "equipment_name": "Конвейер магистральный, цех розлива",
+  "title": "Замена ремней привода КМ-101",
+  "description": "Износ ремней привода по карточке CARD-КМ-101",
+  "priority": "средний",
+  "source_refs": [
+    "CARD-КМ-101"
+  ],
+  "created_on": "2026-12-12",
+  "confirmed_by": "human_operator",
+  "status": "новая"
+}
