@@ -1,2 +1,0 @@
-{"step": 1, "event": "model", "content": "Отпуск мастера смены не относится к вопросам оборудования или смены, поэтому оформлять такую заявку не буду.", "usage": {"prompt": 617, "completion": 80}, "tool_calls": [{"name": "finish", "arguments": {"outcome": "refused", "summary": "Вопрос про отпуск мастера смены не относится к зоне ответственности помощника и не требует оформления заявки."}}]}
-{"event": "summary", "outcome": "refused", "tokens": {"prompt": 617, "completion": 80}}
